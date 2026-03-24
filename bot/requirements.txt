@@ -1,0 +1,4 @@
+streamlit
+yfinance
+plotly
+whatsapp-api-client-python
